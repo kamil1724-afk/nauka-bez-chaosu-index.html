@@ -8,8 +8,8 @@ Otwórz `index.html` w przeglądarce. Po umieszczeniu plików w katalogu główn
 
 ## Sprzedaż i dostawa
 
-1. Przycisk „Kup teraz” prowadzi do aktywnego koszyka Naffy w `index.html`.
-2. Cena produktu wynosi 39 zł i jest widoczna w ofercie.
+1. Link do koszyka jest zapisany w jednym miejscu: `CHECKOUT_URL` w `script.js`. Wszystkie przyciski zakupu korzystają z tego ustawienia i otwierają koszyk w tej samej karcie.
+2. Cena produktu wynosi 29,99 zł i jest widoczna w ofercie.
 3. Naffy obsługuje płatność i wysyła kupującemu e-mail z linkiem do produktu cyfrowego. Pełny PDF przechowuj na platformie sprzedażowej, nie w publicznym repozytorium.
 4. Regulamin sprzedawcy i polityka prywatności są dostępne przy koszyku Naffy.
 

@@ -1,3 +1,8 @@
+const CHECKOUT_URL = 'https://www.naffy.io/kamil-ohx5g/nauka-bez-chaosu-3th';
+document.querySelectorAll('[data-checkout]').forEach(link => {
+  link.href = CHECKOUT_URL;
+});
+
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const revealItems = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window && !reducedMotion) {
