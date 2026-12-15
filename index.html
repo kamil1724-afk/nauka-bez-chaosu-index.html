@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07195e">
+  <meta name="description" content="Nauka bez chaosu — 29-stronicowy przewodnik i zeszyt ćwiczeń, który pomaga maturzyście ułożyć realistyczny plan nauki na najbliższe 7 dni.">
+  <meta property="og:title" content="Nauka bez chaosu — przewodnik + zeszyt ćwiczeń">
+  <meta property="og:description" content="Ułóż plan do matury, który mieści się w prawdziwym życiu — i wiesz, co zrobić dziś.">
+  <meta property="og:type" content="product">
+  <meta property="og:image" content="assets/hero-workbook.webp">
+  <title>Nauka bez chaosu — przewodnik + zeszyt ćwiczeń</title>
+  <style>
+    :root {
+      --navy: #07195e;
+      --navy-2: #0a246f;
+      --blue: #123eea;
+      --blue-2: #3158f4;
+      --teal: #35c5b4;
+      --teal-dark: #188f86;
+      --coral: #ff8c7c;
+      --ink: #17233c;
+      --muted: #65718b;
+      --line: #e4e9f2;
+      --soft: #f5f7fc;
+      --white: #fff;
+      --shadow: 0 24px 70px rgba(11, 26, 79, .12);
+      --radius: 22px;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; color: var(--ink); background: #fff; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    img { display: block; max-width: 100%; }
+    .skip-link { position: absolute; left: 16px; top: -60px; z-index: 1000; background: #fff; color: var(--navy); padding: 10px 14px; border-radius: 10px; }
+    .skip-link:focus { top: 12px; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--teal-dark); font-size: .75rem; font-weight: 850; text-transform: uppercase; letter-spacing: .13em; }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; border-radius: 2px; background: currentColor; }
+    .eyebrow.light { color: #7ce0d4; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { letter-spacing: -.04em; line-height: 1.08; }
+    h1 { font-size: clamp(2.65rem, 5.2vw, 4.65rem); max-width: 720px; margin: 22px 0 24px; font-weight: 820; }
+    h2 { font-size: clamp(2rem, 4vw, 3.15rem); margin: 15px 0 18px; font-weight: 800; }
+    h3 { font-size: 1.23rem; margin-bottom: 10px; }
+    .lead { font-size: clamp(1.05rem, 1.5vw, 1.22rem); line-height: 1.65; }
+    .muted { color: var(--muted); }
+    .section { padding: 108px 0; }
+    .section-head { max-width: 740px; margin-bottom: 46px; }
+    .section-head.center { margin-inline: auto; text-align: center; }
+    .section-head.center .eyebrow { justify-content: center; }
+    .section-head p { color: var(--muted); font-size: 1.08rem; margin-bottom: 0; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 54px; padding: 0 25px; border: 0; border-radius: 8px; background: var(--blue); color: #fff; font-weight: 800; box-shadow: 0 10px 24px rgba(18, 62, 234, .22); cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+    .btn:hover { transform: translateY(-2px); background: #214cf4; box-shadow: 0 14px 30px rgba(18, 62, 234, .3); }
+    .btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+    .btn.secondary { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.32); box-shadow: none; }
+    .btn.secondary:hover { background: rgba(255,255,255,.18); }
+    .arrow { font-size: 1.1em; transition: transform .2s ease; }
+    .btn:hover .arrow { transform: translateX(3px); }
+
+    /* Navigation */
+    .site-header { position: sticky; top: 0; z-index: 100; color: #fff; background: rgba(7,25,94,.95); border-bottom: 1px solid rgba(255,255,255,.1); backdrop-filter: blur(14px); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; min-width: max-content; font-weight: 850; letter-spacing: -.03em; }
+    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 9px; color: var(--navy); background: var(--teal); font-weight: 950; font-size: .92rem; }
+    .brand small { display: block; color: #aab8e7; font-size: .63rem; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; margin-top: 1px; }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.7vw, 34px); font-size: .9rem; color: #d7def5; }
+    .nav-links a:not(.btn):hover { color: #fff; }
+    .nav-links .btn { min-height: 42px; padding: 0 18px; font-size: .85rem; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.25); background: transparent; color: #fff; border-radius: 9px; cursor: pointer; font-size: 1.3rem; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(ellipse at 70% 45%, #153db6 0%, #0c2b91 34%, #07195e 74%); }
+    .hero::after { content: ""; position: absolute; width: 560px; height: 560px; border: 1px solid rgba(255,255,255,.08); border-radius: 50%; left: -310px; bottom: -340px; box-shadow: 0 0 0 60px rgba(255,255,255,.018), 0 0 0 120px rgba(255,255,255,.014); pointer-events: none; }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, .94fr) minmax(440px, 1.06fr); align-items: center; gap: 16px; min-height: 680px; padding: 64px 0 78px; }
+    .hero-copy { position: relative; z-index: 2; padding: 20px 0; }
+    .hero .pretitle { display: inline-flex; align-items: center; gap: 9px; padding: 8px 13px; border-radius: 99px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); color: #d9e3ff; font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .hero h1 span { color: #82e1d7; }
+    .hero .lead { max-width: 590px; color: #c9d4f4; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 30px 0 25px; }
+    .hero-note { display: flex; gap: 9px; align-items: flex-start; color: #aebde8; font-size: .83rem; max-width: 540px; }
+    .hero-note b { color: #fff; }
+    .hero-visual { position: relative; margin-right: -70px; margin-left: -10px; }
+    .hero-visual img { width: 100%; border-radius: 8px; mix-blend-mode: screen; filter: drop-shadow(0 28px 42px rgba(0,0,0,.24)); }
+    .hero-stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 34px; }
+    .hero-stat { display: flex; align-items: center; gap: 10px; color: #d6def5; font-size: .82rem; }
+    .hero-stat b { display: block; color: #fff; font-size: 1.05rem; line-height: 1.2; }
+    .stat-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 5px rgba(53,197,180,.12); }
+
+    /* Problem */
+    .problem { background: var(--soft); }
+    .problem-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .problem-card { min-height: 230px; padding: 26px 24px; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 24px rgba(20,35,75,.035); }
+    .problem-card .number { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #eaf0ff; color: var(--blue); font-weight: 900; margin-bottom: 24px; }
+    .problem-card h3 { font-size: 1.12rem; }
+    .problem-card p { color: var(--muted); font-size: .93rem; margin-bottom: 0; }
+
+    /* Process */
+    .process { color: #fff; background: linear-gradient(125deg, #07195e 0%, #0b2a8b 100%); }
+    .process .section-head p { color: #c0cdef; }
+    .steps { display: grid; grid-template-columns: repeat(5,1fr); gap: 14px; margin-top: 42px; }
+    .step { position: relative; padding: 25px 20px 22px; min-height: 184px; background: rgba(255,255,255,.065); border: 1px solid rgba(255,255,255,.13); border-radius: 13px; }
+    .step:not(:last-child)::after { content: "→"; position: absolute; right: -17px; top: 36px; z-index: 2; width: 20px; color: #74d9cf; font-size: 1.2rem; font-weight: 800; }
+    .step small { display: block; color: #7ee0d4; font-weight: 850; letter-spacing: .11em; font-size: .72rem; margin-bottom: 24px; }
+    .step h3 { font-size: 1.13rem; margin-bottom: 8px; }
+    .step p { margin: 0; color: #bdc9eb; font-size: .85rem; }
+    .process-foot { display: flex; align-items: center; justify-content: center; gap: 13px; margin-top: 32px; color: #d8e2ff; font-size: .92rem; text-align: center; }
+    .process-foot span { color: var(--teal); font-size: 1.35rem; }
+
+    /* Inside */
+    .inside-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .inside-card { padding: 28px 27px; border: 1px solid var(--line); border-radius: 16px; background: #fff; transition: transform .2s ease, box-shadow .2s ease; }
+    .inside-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .inside-card .tag { display: inline-block; font-size: .71rem; font-weight: 850; letter-spacing: .1em; color: var(--teal-dark); text-transform: uppercase; margin-bottom: 18px; }
+    .inside-card p { color: var(--muted); font-size: .94rem; margin-bottom: 0; }
+    .inside-card ul { margin: 14px 0 0; padding-left: 18px; color: #42506b; font-size: .9rem; }
+    .inside-card li { margin: 6px 0; }
+    .inside-bottom { display: flex; justify-content: space-between; align-items: center; gap: 26px; padding: 26px 30px; margin-top: 24px; border-radius: 15px; background: #edf2ff; }
+    .inside-bottom p { margin: 0; color: #43516c; }
+    .inside-bottom strong { color: var(--navy); }
+
+    /* Preview */
+    .preview { background: #f4f6fb; }
+    .preview-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+    .sheet-card { padding: 17px; background: #fff; border: 1px solid #e2e8f2; border-radius: 15px; box-shadow: 0 12px 35px rgba(14,32,85,.07); }
+    .sheet { min-height: 260px; padding: 19px; border: 1px solid #e4e8ef; background: linear-gradient(#fff,#fbfcfe); }
+    .sheet-kicker { color: var(--teal-dark); font-size: .62rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+    .sheet-title { color: #17253f; font-size: 1.08rem; font-weight: 850; letter-spacing: -.03em; margin: 7px 0 12px; }
+    .sheet-sub { color: #65718b; font-size: .66rem; margin-bottom: 13px; }
+    .mini-table { width: 100%; border-collapse: collapse; font-size: .57rem; color: #59647a; }
+    .mini-table th { background: #122541; color: #fff; text-align: left; padding: 7px 6px; }
+    .mini-table td { border: 1px solid #e0e5ed; padding: 9px 6px; height: 29px; }
+    .mini-table tr:nth-child(even) td { background: #f4f6fa; }
+    .mini-line { height: 7px; background: #e9edf4; border-radius: 10px; margin: 12px 0; }
+    .mini-line.short { width: 55%; }
+    .mini-line.mid { width: 78%; }
+    .mini-check { display: flex; gap: 7px; align-items: center; color: #69758b; font-size: .64rem; margin: 9px 0; }
+    .mini-check::before { content: ""; width: 10px; height: 10px; border: 1px solid #8a99b3; border-radius: 2px; }
+    .sheet-label { padding: 16px 2px 2px; }
+    .sheet-label b { display: block; font-size: 1rem; margin-bottom: 4px; }
+    .sheet-label span { color: var(--muted); font-size: .85rem; }
+    .preview-note { font-size: .82rem; color: #7a859a; margin: 25px 0 0; text-align: center; }
+
+    /* Benefits */
+    .benefit-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 65px; align-items: start; }
+    .benefit-intro { position: sticky; top: 110px; }
+    .benefit-intro p { color: var(--muted); }
+    .benefit-list { display: grid; gap: 13px; }
+    .benefit { display: grid; grid-template-columns: 48px 1fr; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .benefit:last-child { border-bottom: 0; }
+    .benefit-icon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 13px; color: var(--teal-dark); background: #e4f7f4; font-size: 1.15rem; font-weight: 900; }
+    .benefit h3 { font-size: 1.05rem; margin: 1px 0 5px; }
+    .benefit p { color: var(--muted); font-size: .9rem; margin: 0; }
+
+    /* Audience */
+    .audience { background: #f6f8fc; }
+    .audience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .audience-panel { padding: 34px; border-radius: 18px; background: #fff; border: 1px solid var(--line); }
+    .audience-panel.good { border-top: 4px solid var(--teal); }
+    .audience-panel.note { border-top: 4px solid #f0ad54; }
+    .audience-panel ul { list-style: none; margin: 20px 0 0; padding: 0; }
+    .audience-panel li { display: flex; gap: 11px; margin: 13px 0; color: #495671; }
+    .audience-panel li::before { content: "✓"; color: var(--teal-dark); font-weight: 900; }
+    .audience-panel.note li::before { content: "•"; color: #d18a2f; }
+    .audience-panel p { color: var(--muted); margin: 0; font-size: .92rem; }
+
+    /* Offer */
+    .offer { color: #fff; background: radial-gradient(ellipse at 76% 34%, #173cba 0%, #0b2a88 35%, #07195e 78%); overflow: hidden; }
+    .offer-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 65px; }
+    .offer-art { position: relative; }
+    .offer-art img { width: 100%; border-radius: 14px; filter: drop-shadow(0 25px 45px rgba(0,0,0,.24)); }
+    .offer-copy h2 { max-width: 600px; }
+    .offer-copy p { color: #cbd6f5; }
+    .offer-meta { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+    .offer-meta span { padding: 8px 12px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.07); border-radius: 7px; color: #e3eaff; font-size: .81rem; }
+    .price-row { display: flex; align-items: center; gap: 18px; margin: 28px 0 22px; }
+    .price-label { color: #aebee9; font-size: .74rem; text-transform: uppercase; font-weight: 800; letter-spacing: .12em; }
+    .price { color: #fff; font-size: clamp(1.8rem, 3vw, 2.35rem); font-weight: 850; letter-spacing: -.04em; }
+    .offer-copy .btn { background: var(--teal); color: #062052; box-shadow: 0 12px 30px rgba(53,197,180,.2); }
+    .offer-copy .btn:hover { background: #65decf; }
+    .delivery { display: flex; gap: 10px; align-items: flex-start; color: #b7c5ec; font-size: .82rem; margin-top: 18px; }
+    .delivery strong { color: #fff; }
+    .demo-alert { display: none; margin-top: 17px; padding: 13px 15px; border-radius: 10px; border: 1px solid rgba(255,255,255,.23); background: rgba(255,255,255,.09); color: #fff; font-size: .86rem; }
+    .demo-alert.show { display: block; }
+
+    /* FAQ and footer */
+    .faq-list { max-width: 850px; margin: 0 auto; border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { position: relative; list-style: none; padding: 22px 44px 22px 2px; cursor: pointer; font-size: 1.03rem; font-weight: 780; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 7px; top: 17px; color: var(--blue); font-size: 1.55rem; font-weight: 400; transition: transform .2s ease; }
+    details[open] summary::after { content: "−"; }
+    details p { padding: 0 40px 22px 2px; margin: 0; color: var(--muted); }
+    .footer { padding: 54px 0 26px; color: #c1cbea; background: #06154f; }
+    .footer-main { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 50px; padding-bottom: 40px; }
+    .footer .brand { color: #fff; margin-bottom: 17px; }
+    .footer p { color: #a9b8e4; font-size: .86rem; max-width: 380px; }
+    .footer h3 { color: #fff; font-size: .88rem; letter-spacing: 0; margin-bottom: 14px; }
+    .footer a { display: block; color: #b8c5e9; font-size: .85rem; margin: 9px 0; }
+    .footer a:hover { color: #fff; }
+    .placeholder { color: #91a1d2; font-style: italic; }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.13); color: #8e9dc9; font-size: .77rem; }
+    .toast { position: fixed; z-index: 300; bottom: 24px; left: 50%; width: min(520px, calc(100% - 32px)); transform: translate(-50%, 18px); opacity: 0; pointer-events: none; padding: 15px 18px; border-radius: 12px; color: #fff; background: #102a78; border: 1px solid rgba(255,255,255,.2); box-shadow: 0 18px 45px rgba(0,0,0,.25); transition: opacity .25s ease, transform .25s ease; font-size: .9rem; }
+    .toast.show { transform: translate(-50%, 0); opacity: 1; }
+    .reveal { opacity: 1; transform: none; }
+    .js-motion .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); }
+    .js-motion .reveal.visible { opacity: 1; transform: translateY(0); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr 1fr; min-height: 600px; }
+      .hero-visual { margin-right: -45px; }
+      .problem-grid { grid-template-columns: repeat(2,1fr); }
+      .steps { grid-template-columns: repeat(3,1fr); }
+      .step:nth-child(3)::after { display: none; }
+      .benefit-layout { gap: 35px; }
+      .offer-grid { gap: 35px; }
+    }
+    @media (max-width: 720px) {
+      html { scroll-padding-top: 72px; }
+      .wrap { width: min(var(--max), calc(100% - 36px)); }
+      .section { padding: 76px 0; }
+      .section-head { margin-bottom: 32px; }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: inline-grid; place-items: center; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 16px 22px 22px; background: #07195e; border-bottom: 1px solid rgba(255,255,255,.13); flex-direction: column; align-items: stretch; gap: 12px; }
+      .nav-links.open { display: flex; }
+      .nav-links a:not(.btn) { padding: 8px 0; }
+      .nav-links .btn { width: 100%; }
+      .hero-grid { grid-template-columns: 1fr; padding: 58px 0 52px; gap: 10px; }
+      .hero-copy { padding: 0; }
+      .hero h1 { font-size: clamp(2.55rem, 11vw, 4.1rem); margin: 19px 0; }
+      .hero .lead { font-size: 1.02rem; }
+      .hero-visual { margin: 0 -18px -8px; }
+      .hero-visual img { width: 100%; border-radius: 0; }
+      .hero-actions { gap: 10px; }
+      .hero-actions .btn { flex: 1 1 170px; }
+      .hero-stats { gap: 18px; margin-top: 24px; }
+      .hero-stat { font-size: .77rem; }
+      .problem-grid, .inside-grid, .preview-grid, .audience-grid, .offer-grid, .benefit-layout, .footer-main { grid-template-columns: 1fr; }
+      .problem-card { min-height: auto; padding: 22px; }
+      .problem-card .number { margin-bottom: 14px; }
+      .steps { grid-template-columns: 1fr; gap: 10px; }
+      .step { min-height: 0; padding: 20px; }
+      .step small { margin-bottom: 12px; }
+      .step:not(:last-child)::after { content: "↓"; display: block; top: auto; right: 20px; bottom: -19px; }
+      .step:nth-child(3)::after { display: block; }
+      .process-foot { align-items: flex-start; text-align: left; }
+      .inside-card { padding: 23px; }
+      .inside-bottom { align-items: flex-start; flex-direction: column; padding: 22px; }
+      .sheet { min-height: 235px; }
+      .benefit-intro { position: static; }
+      .benefit { padding: 17px 0; }
+      .audience-panel { padding: 25px; }
+      .offer-grid { gap: 18px; }
+      .offer-art { max-width: 520px; margin-inline: auto; }
+      .offer-copy { padding-top: 0; }
+      .footer-main { gap: 26px; }
+      .footer-bottom { flex-direction: column; gap: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .js-motion .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Nauka bez chaosu — strona główna">
+        <span class="brand-mark">nb</span><span>Nauka bez chaosu<small>przewodnik + zeszyt ćwiczeń</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <nav class="nav-links" id="nav-links" aria-label="Menu główne">
+        <a href="#w-srodku">Co jest w środku</a>
+        <a href="#dla-kogo">Dla kogo</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn" href="#oferta">Kup teraz <span class="arrow">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <div class="pretitle">Przewodnik + zeszyt ćwiczeń <span>·</span> 29 stron</div>
+          <h1>Ułóż plan do matury, który <span>mieści się w prawdziwym życiu.</span></h1>
+          <p class="lead">Zamień kilka przedmiotów, zaległości i zmienny tydzień w prosty plan: wiesz, co jest ważne, co zrobić na najbliższej sesji i jak wrócić do pracy, kiedy coś wypadnie.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#oferta">Kup teraz <span class="arrow">↗</span></a>
+            <a class="btn secondary" href="#w-srodku">Zobacz zawartość</a>
+          </div>
+          <div class="hero-note"><span aria-hidden="true">✳</span><span>Nie obiecuje wyniku egzaminu. Pomaga ułożyć <b>realistyczny plan na najbliższe 7 dni</b> i regularnie go poprawiać.</span></div>
+          <div class="hero-stats" aria-label="Informacje o produkcie">
+            <div class="hero-stat"><i class="stat-dot"></i><span><b>29 stron</b> przewodnik i ćwiczenia</span></div>
+            <div class="hero-stat"><i class="stat-dot"></i><span><b>14 dni</b> planu wdrożenia</span></div>
+            <div class="hero-stat"><i class="stat-dot"></i><span><b>PDF</b> do pracy własnej</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img src="assets/hero-workbook.webp" alt="Mockup e-booka Nauka bez chaosu oraz otwartego zeszytu ćwiczeń z tabelami i polami do uzupełnienia" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem" id="problem">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Znasz to?</span>
+          <h2>To nie musi być brak ambicji.<br>Może plan jest po prostu zbyt ogólny.</h2>
+          <p>W przewodniku rozpoznasz pułapki, przez które planowanie zajmuje czas, a trudno przejść do konkretnej pracy.</p>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card reveal"><span class="number">01</span><h3>„Uczę się chemii”</h3><p>Nie wiadomo, co otworzyć, ile pracować ani po czym poznać, że blok został wykonany.</p></article>
+          <article class="problem-card reveal"><span class="number">02</span><h3>„Mam 5 godzin dziennie”</h3><p>W kalendarzu znikają szkoła, dojazdy, odpoczynek i zmęczenie po całym dniu.</p></article>
+          <article class="problem-card reveal"><span class="number">03</span><h3>„Muszę nadrobić wszystko”</h3><p>Ogromny cel nie podpowiada pierwszego kroku. Łatwiej zmieniać notatki niż rozwiązać zadanie.</p></article>
+          <article class="problem-card reveal"><span class="number">04</span><h3>„Wrócę od poniedziałku”</h3><p>Jeden opuszczony blok zaczyna przesuwać kolejne. Brakuje prostego sposobu powrotu.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow light">System zamiast chaosu</span>
+          <h2>Pięć kroków, które porządkują naukę.</h2>
+          <p>Najpierw ustalasz zakres i sprawdzasz, czego naprawdę potrzebujesz. Dopiero potem wpisujesz pracę do kalendarza.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal"><small>01 / ZAKRES</small><h3>Egzaminy</h3><p>Zapisz przedmioty, poziomy, terminy i aktualne wymagania.</p></article>
+          <article class="step reveal"><small>02 / DIAGNOZA</small><h3>Mapa braków</h3><p>Oceń małe zakresy po samodzielnych zadaniach, nie po znajomości notatek.</p></article>
+          <article class="step reveal"><small>03 / DECYZJA</small><h3>Priorytety</h3><p>Porównaj znaczenie, pilność i możliwość zrobienia następnego kroku.</p></article>
+          <article class="step reveal"><small>04 / PLAN</small><h3>Tydzień</h3><p>Ułóż bloki wokół prawdziwych obowiązków i zostaw bufor.</p></article>
+          <article class="step reveal"><small>05 / PRZEGLĄD</small><h3>Korekta</h3><p>Sprawdź dowody postępu i wybierz jedną zmianę na kolejny tydzień.</p></article>
+        </div>
+        <div class="process-foot reveal"><span>↳</span> Plan ma służyć nauce — nie odwrotnie.</div>
+      </div>
+    </section>
+
+    <section class="section" id="w-srodku">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Co znajdziesz w środku</span>
+          <h2>Od pierwszej diagnozy do planu, który można poprawiać.</h2>
+          <p>Przewodnik prowadzi przez cały proces, zamiast zostawiać Cię z pojedynczą techniką lub przypadkową listą tematów.</p>
+        </div>
+        <div class="inside-grid">
+          <article class="inside-card reveal"><span class="tag">01 — 03 / Przygotowanie</span><h3>Ustal, co naprawdę zdajesz</h3><p>Porządkujesz zakres egzaminów i terminy, sprawdzasz wymagania CKE dla swojego rocznika i robisz krótką diagnozę.</p><ul><li>lista egzaminów i terminów</li><li>kolory braków: zielony, żółty, czerwony</li><li>lista konkretnych pytań</li></ul></article>
+          <article class="inside-card reveal"><span class="tag">04 — 06 / Planowanie</span><h3>Wybierz priorytety i policz czas</h3><p>Decydujesz, co ma znaczenie w tym tygodniu, ile masz realnych okien na naukę i gdzie zostawić rezerwę.</p><ul><li>kryteria priorytetu</li><li>budżet prawdziwego tygodnia</li><li>plan tygodniowy w pięciu krokach</li></ul></article>
+          <article class="inside-card reveal"><span class="tag">07 — 08 / Nauka</span><h3>Zamień blok w działanie</h3><p>Ustalasz konkretny start, sprawdzasz pamięć i wracasz do materiału po odstępie, zamiast tylko czytać go ponownie.</p><ul><li>protokół startu na 3 minuty</li><li>przypomnij → sprawdź → popraw</li><li>elastyczne powtórki</li></ul></article>
+          <article class="inside-card reveal"><span class="tag">09 — 10 / Korekta</span><h3>Wróć, kiedy plan się posypie</h3><p>Uczysz się wybierać jedno ważne zadanie do przeniesienia i mierzyć postęp dowodem wykonania, nie samym czasem.</p><ul><li>procedura powrotu po przerwie</li><li>analiza typowych błędów</li><li>cotygodniowy przegląd 15 minut</li></ul></article>
+          <article class="inside-card reveal"><span class="tag">11 — 12 / Wdrożenie</span><h3>Testuj system przez 14 dni</h3><p>Rozpoznajesz częste pułapki planowania i wdrażasz jedną zmianę naraz, obserwując, co działa w Twoim tygodniu.</p><ul><li>8 typowych błędów i poprawek</li><li>plan wdrożenia dzień po dniu</li><li>lista kontroli po dwóch tygodniach</li></ul></article>
+          <article class="inside-card reveal"><span class="tag">13 — 14 / Materiały</span><h3>Pracuj na własnych arkuszach</h3><p>Wypełniasz gotowe pola, zapisujesz decyzje i wracasz do nich podczas kolejnego przeglądu.</p><ul><li>5 arkuszy do skopiowania</li><li>źródła i ograniczenia poradnika</li><li>miejsce na własne notatki</li></ul></article>
+        </div>
+        <div class="inside-bottom reveal"><p><strong>Ważne:</strong> wskazówki są ogólne. Zakres, terminy i formułę egzaminu dopasuj do własnego przedmiotu i rocznika — aktualne komunikaty sprawdzaj w CKE.</p><a class="btn" href="#oferta">Przejdź do oferty <span class="arrow">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section preview">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Nie samą teorią</span>
+          <h2>Zobacz, na czym będziesz pracować.</h2>
+          <p>W środku czekają arkusze, które pomagają przełożyć wskazówki na własny tydzień, sesję i powtarzające się błędy.</p>
+        </div>
+        <div class="preview-grid">
+          <article class="sheet-card reveal">
+            <div class="sheet">
+              <div class="sheet-kicker">Arkusz 1</div><div class="sheet-title">Plan tygodnia do skopiowania</div>
+              <div class="sheet-sub">Moje 3–5 rezultatów na ten tydzień</div>
+              <div class="mini-line"></div><div class="mini-line mid"></div><div class="mini-line short"></div>
+              <table class="mini-table"><thead><tr><th>Dzień</th><th>Zadanie</th><th>Dowód</th></tr></thead><tbody><tr><td>Pon.</td><td>Matematyka</td><td>□</td></tr><tr><td>Wt.</td><td>Biologia</td><td>□</td></tr><tr><td>Śr.</td><td>Język</td><td>□</td></tr><tr><td>Czw.</td><td>Powtórka</td><td>□</td></tr></tbody></table>
+              <div class="mini-check">Blok buforowy</div>
+            </div>
+            <div class="sheet-label"><b>Plan tygodnia</b><span>Przedmiot, zadanie i dowód wykonania.</span></div>
+          </article>
+          <article class="sheet-card reveal">
+            <div class="sheet">
+              <div class="sheet-kicker">Arkusz 2</div><div class="sheet-title">Karta jednej sesji</div>
+              <div class="sheet-sub">Przedmiot / temat: __________________</div>
+              <div class="mini-line"></div><div class="mini-line"></div><div class="mini-line mid"></div>
+              <div class="sheet-kicker" style="margin-top:19px">Po sesji</div>
+              <div class="mini-check">Co udało się wykonać?</div><div class="mini-line"></div>
+              <div class="mini-check">Gdzie się zatrzymałem/am?</div><div class="mini-line"></div>
+              <div class="mini-check">Jaki jest następny krok?</div><div class="mini-line mid"></div>
+            </div>
+            <div class="sheet-label"><b>Karta sesji</b><span>Jasny start, sprawdzenie i kolejny krok.</span></div>
+          </article>
+          <article class="sheet-card reveal">
+            <div class="sheet">
+              <div class="sheet-kicker">Arkusz 3</div><div class="sheet-title">Dziennik błędów</div>
+              <div class="sheet-sub">Błąd to wskazówka, co przećwiczyć.</div>
+              <table class="mini-table"><thead><tr><th>Zadanie</th><th>Skąd błąd?</th></tr></thead><tbody><tr><td>________</td><td>________</td></tr><tr><td>________</td><td>________</td></tr><tr><td>________</td><td>________</td></tr></tbody></table>
+              <div class="sheet-kicker" style="margin-top:17px">Kategorie</div>
+              <div class="mini-check">Nie znam pojęcia</div><div class="mini-check">Zła metoda</div><div class="mini-check">Rachunek / pośpiech</div>
+            </div>
+            <div class="sheet-label"><b>Dziennik błędów</b><span>Opis przyczyny zamiast samej poprawnej odpowiedzi.</span></div>
+          </article>
+        </div>
+        <p class="preview-note">Podglądy odtwarzają układ ćwiczeń na podstawie arkuszy z publikacji. Nie udostępniają pełnego pliku PDF.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap benefit-layout">
+        <div class="benefit-intro reveal">
+          <span class="eyebrow">Co możesz zyskać</span>
+          <h2>Wiesz, co zrobić dziś — i co sprawdzić jutro.</h2>
+          <p>Po lekturze nie dostajesz uniwersalnego grafiku dla wszystkich. Masz proces i arkusze, dzięki którym dopasujesz plan do własnych przedmiotów i dostępnego czasu.</p>
+          <a class="btn" href="#oferta">Zobacz ofertę <span class="arrow">↗</span></a>
+        </div>
+        <div class="benefit-list">
+          <article class="benefit reveal"><span class="benefit-icon">01</span><div><h3>Rozpoznasz, czego naprawdę nie umiesz</h3><p>Ocenisz małe zakresy po samodzielnej próbie i nazwiesz typ trudności: wiedza, metoda, rachunek, polecenie, stres lub czas.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-icon">02</span><div><h3>Wybierzesz kilka ważnych priorytetów</h3><p>Porównasz znaczenie, pilność i możliwość działania — zamiast próbować nadrabiać wszystko naraz.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-icon">03</span><div><h3>Ułożysz tydzień wokół prawdziwego życia</h3><p>Uwzględnisz szkołę, dojazdy, sen, odpoczynek, trudniejsze dni i wolny blok buforowy.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-icon">04</span><div><h3>Zamienisz hasła w zadania do wykonania</h3><p>Każdy blok dostanie czasownik, zakres i sposób sprawdzenia — na przykład konkretne zadania i zapis poprawionych błędów.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-icon">05</span><div><h3>Sprawdzisz pamięć, a nie tylko przeczytasz notatki</h3><p>Przećwiczysz schemat: przypomnij, sprawdź, popraw i wróć do materiału po odstępie.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-icon">06</span><div><h3>Wrócisz do planu po gorszym tygodniu</h3><p>Wybierzesz jeden ważny krok zamiast automatycznie przenosić wszystkie zaległości na jutro.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section audience" id="dla-kogo">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Czy to dla Ciebie?</span>
+          <h2>Przewodnik dla maturzysty, który chce odzyskać jasny następny krok.</h2>
+          <p>Najwięcej skorzystasz, gdy potrzebujesz uporządkować kilka przedmiotów i zacząć od wykonalnego tygodnia.</p>
+        </div>
+        <div class="audience-grid">
+          <div class="audience-panel good reveal"><h3>To może być dobry wybór, jeśli…</h3><ul><li>przygotowujesz się do kilku egzaminów lub poziomów</li><li>masz nierówne braki i trudno ustalić, od czego zacząć</li><li>Twoje plany często nie mieszczą się w tygodniu</li><li>po opuszczonym bloku trudno Ci wrócić do pracy</li><li>chcesz mieć arkusze do planowania i przeglądu</li></ul></div>
+          <div class="audience-panel note reveal"><h3>Warto wiedzieć przed zakupem</h3><ul><li>to nie jest gotowy rozkład nauki dla każdego przedmiotu</li><li>nie zawiera kompletnego kursu z matematyki, biologii ani innych przedmiotów</li><li>nie zastępuje wymagań i informatorów CKE dla Twojego rocznika</li><li>nie gwarantuje określonego wyniku egzaminu</li><li>wskazówki trzeba dopasować do własnego planu i poziomu</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offer" id="oferta">
+      <div class="wrap offer-grid">
+        <div class="offer-art reveal"><img src="assets/hero-workbook.webp" alt="Okładka e-booka Nauka bez chaosu oraz otwarty zeszyt ćwiczeń" loading="lazy"></div>
+        <div class="offer-copy reveal">
+          <span class="eyebrow light">Jedna publikacja · konkretny plan</span>
+          <h2>Nauka bez chaosu</h2>
+          <p class="lead">Praktyczny przewodnik i zeszyt ćwiczeń, który pomaga przejść od diagnozy braków do realistycznego planu na 7 dni.</p>
+          <div class="offer-meta"><span>PDF</span><span>29 stron</span><span>5 arkuszy do skopiowania</span><span>Plan wdrożenia na 14 dni</span></div>
+          <div class="price-row"><div><div class="price-label">Cena e-booka</div><div class="price">Do uzupełnienia</div></div></div>
+          <button class="btn" type="button" data-buy> Kup teraz <span class="arrow">↗</span></button>
+          <div class="demo-alert" id="demo-alert" role="status" aria-live="polite">To wersja demonstracyjna — link do płatności nie został jeszcze ustawiony. W pliku index.html uzupełnij zmienną PAYMENT_URL adresem koszyka Naffy, Easycart lub innej platformy.</div>
+          <div class="delivery"><span aria-hidden="true">↳</span><span><strong>Jak otrzymasz plik?</strong> Po skonfigurowaniu koszyka platforma powinna automatycznie udostępniać PDF po opłaceniu zamówienia. W tej wersji demonstracyjnej płatność i wysyłka nie są aktywne.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Najczęstsze pytania</h2><p>Najważniejsze informacje przed zakupem.</p></div>
+        <div class="faq-list reveal">
+          <details><summary>W jakim formacie otrzymam produkt?</summary><p>Publikacja jest przygotowana jako plik PDF. Zawiera 29 stron przewodnika i zeszytu ćwiczeń.</p></details>
+          <details><summary>Jak otrzymam e-booka po zakupie?</summary><p>Link do płatności nie jest jeszcze podłączony. Po wyborze platformy sprzedażowej trzeba skonfigurować koszyk i automatyczne dostarczenie pliku po opłaceniu zamówienia. Dopiero wtedy zakup i wysyłka będą działać.</p></details>
+          <details><summary>Czy mogę czytać e-book na telefonie?</summary><p>Tak. To plik PDF, więc możesz otworzyć go na telefonie, tablecie lub komputerze w standardowej przeglądarce PDF. Arkusze można też wydrukować albo skopiować do własnych notatek.</p></details>
+          <details><summary>Czy potrzebuję specjalnego programu?</summary><p>Nie. Wystarczy zwykły czytnik PDF lub przeglądarka, która otwiera pliki PDF.</p></details>
+          <details><summary>Czy poradnik jest odpowiedni dla początkujących?</summary><p>Jest przeznaczony dla maturzysty, który przygotowuje się do kilku egzaminów, ma nierówne braki i potrzebuje rozpocząć pracę od konkretnego kroku. Prowadzi od listy egzaminów i krótkiej diagnozy do planu tygodniowego.</p></details>
+          <details><summary>Czy e-book gwarantuje określony wynik matury?</summary><p>Nie. Publikacja wyraźnie zaznacza, że plan nie gwarantuje wyniku egzaminu. Ma ułatwiać systematyczną pracę, sprawdzanie postępów i korygowanie kierunku.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <a class="brand" href="#top"><span class="brand-mark">nb</span><span>Nauka bez chaosu<small>przewodnik + zeszyt ćwiczeń</small></span></a>
+          <p>Praktyczny system planowania przygotowań do matury — z miejscem na diagnozę, priorytety, realny tydzień i powrót do nauki.</p>
+        </div>
+        <div><h3>Informacje</h3><a href="#w-srodku">Zawartość e-booka</a><a href="#dla-kogo">Dla kogo jest publikacja</a><a href="#faq">FAQ</a></div>
+        <div><h3>Dane sprzedawcy i dokumenty</h3><p class="placeholder">[Nazwa firmy / imię i nazwisko sprzedawcy]</p><p class="placeholder">[Adres i dane rejestrowe]</p><p class="placeholder">[Adres e-mail do kontaktu]</p><a class="placeholder" href="#" data-placeholder-link>Regulamin sklepu — do uzupełnienia</a><a class="placeholder" href="#" data-placeholder-link>Polityka prywatności — do uzupełnienia</a><a class="placeholder" href="#" data-placeholder-link>Informacje o prawach konsumenta — do uzupełnienia</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Nauka bez chaosu</span><span>Informacje prawne i dane sprzedawcy wymagają uzupełnienia przed uruchomieniem sprzedaży.</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // KONFIGURACJA SPRZEDAŻY: wklej tutaj pełny adres strony koszyka / płatności.
+    // Przykład: const PAYMENT_URL = "https://twoj-koszyk.example/produkt";
+    // Puste pole oznacza tryb demonstracyjny — żaden zakup nie zostanie zasymulowany.
+    const PAYMENT_URL = "";
+
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
+      menuButton.textContent = open ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Otwórz menu');
+      menuButton.textContent = '☰';
+    }));
+
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 5600);
+    }
+    document.querySelectorAll('[data-buy]').forEach(button => button.addEventListener('click', () => {
+      if (PAYMENT_URL.trim()) {
+        window.location.assign(PAYMENT_URL);
+      } else {
+        document.getElementById('demo-alert').classList.add('show');
+        showToast('Tryb demonstracyjny: płatność nie jest jeszcze podłączona.');
+      }
+    }));
+    document.querySelectorAll('[data-placeholder-link]').forEach(link => link.addEventListener('click', event => {
+      event.preventDefault();
+      showToast('Ten dokument wymaga uzupełnienia przez sprzedawcę przed publikacją.');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Delikatne wejścia sekcji; bez animacji przy ustawieniu prefers-reduced-motion.
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('js-motion');
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
+  </script>
+</body>
+</html>
