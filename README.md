@@ -9,7 +9,7 @@ Otwórz `index.html` w przeglądarce. Po umieszczeniu plików w katalogu główn
 ## Przed rozpoczęciem sprzedaży
 
 1. W `script.js` wstaw adres bezpiecznego koszyka w stałej `CHECKOUT_URL`.
-2. W `index.html` uzupełnij cenę produktu.
+2. Cena produktu jest ustawiona na 39 zł. Jeśli ją zmienisz, zaktualizuj `index.html`.
 3. Prześlij pełny PDF prywatnie na platformę, która po płatności dostarczy go klientowi. Nie dodawaj pełnego e-booka do publicznego repozytorium ani katalogu publikacji.
 4. Uzupełnij dane sprzedawcy i kontakt oraz opublikuj regulamin, politykę prywatności i informacje dla konsumenta.
 
