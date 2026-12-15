@@ -1,1 +1,1 @@
-# C-Users-kkami-Documents-ChatGPT-K-cik-urody-nauka-bez-chaosu-index.html
+nauka-bez-chaosu-index.html
