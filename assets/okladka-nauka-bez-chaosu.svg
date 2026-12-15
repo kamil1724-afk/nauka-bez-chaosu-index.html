@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Nauka bez chaosu — okładka e-booka</title>
+  <desc id="desc">Granatowo-kobaltowa okładka praktycznego przewodnika i zeszytu ćwiczeń dla maturzystów. Koralowy tytuł, turkusowy akcent i graficzne motywy planu tygodnia.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#123fd1"/>
+      <stop offset=".48" stop-color="#092a9b"/>
+      <stop offset="1" stop-color="#07184f"/>
+    </linearGradient>
+    <linearGradient id="cover" x1=".08" y1="0" x2=".95" y2="1">
+      <stop stop-color="#1643c9"/>
+      <stop offset=".52" stop-color="#0c2b93"/>
+      <stop offset="1" stop-color="#071d68"/>
+    </linearGradient>
+    <linearGradient id="pages" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#dce4f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(302 330) rotate(50) scale(1050 900)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3868f3" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#3868f3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="135" y="60" width="1000" height="1500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="34"/>
+      <feOffset dx="18" dy="36"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".46"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#glow)"/>
+  <g fill="none" stroke="#9db7ff" opacity=".13">
+    <circle cx="1000" cy="205" r="250"/><circle cx="1000" cy="205" r="325"/><circle cx="1000" cy="205" r="400"/>
+    <path d="M0 1280c230-70 440-70 650 0s420 70 550 0"/>
+    <path d="M0 1318c230-70 440-70 650 0s420 70 550 0"/>
+  </g>
+  <g filter="url(#shadow)" transform="translate(176 109) rotate(-5 430 680)">
+    <path d="M214 79 888 50c28-1 48 20 48 48v1194l-729 39V130c0-28 9-48 7-51Z" fill="#07143d" opacity=".86" transform="translate(28 22)"/>
+    <path d="m187 96 676-31c27-1 48 21 48 48v1188l-728 35V143c0-26 5-45 4-47Z" fill="url(#pages)"/>
+    <path d="m163 73 677-31c27-1 48 20 48 48v1188l-729 35V120c0-27 4-45 4-47Z" fill="url(#cover)" stroke="#5d83f1" stroke-opacity=".6" stroke-width="3"/>
+    <path d="M184 111 195 109 197 1255l-11 1Z" fill="#315bd0" opacity=".92"/>
+    <path d="M247 207h184" stroke="#55d9c5" stroke-width="8" stroke-linecap="round"/>
+    <text x="250" y="180" fill="#9ce8dc" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="5">PRZEWODNIK + ZESZYT ĆWICZEŃ</text>
+    <text x="242" y="489" fill="#ff8977" font-family="Arial,Helvetica,sans-serif" font-size="106" font-style="italic" font-weight="800" letter-spacing="-5">Nauka</text>
+    <text x="242" y="612" fill="#f7f8fb" font-family="Arial,Helvetica,sans-serif" font-size="93" font-weight="700" letter-spacing="-4">bez</text>
+    <text x="242" y="725" fill="#ff8977" font-family="Arial,Helvetica,sans-serif" font-size="94" font-style="italic" font-weight="800" letter-spacing="-4">chaosu</text>
+    <path d="M245 781h335" stroke="#55d9c5" stroke-width="4"/>
+    <text x="246" y="841" fill="#e2eafb" font-family="Arial,Helvetica,sans-serif" font-size="27">Ułóż plan do matury, który</text>
+    <text x="246" y="882" fill="#e2eafb" font-family="Arial,Helvetica,sans-serif" font-size="27">mieści się w prawdziwym życiu.</text>
+    <text x="246" y="923" fill="#e2eafb" font-family="Arial,Helvetica,sans-serif" font-size="27">Wiesz, co zrobić dziś.</text>
+    <g transform="translate(247 1010)">
+      <text x="0" y="0" fill="#9ce8dc" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ZAKRES</text>
+      <path d="M0 27h386" stroke="#9db7ff" stroke-opacity=".45"/>
+      <g transform="translate(0 59)">
+        <rect width="28" height="28" rx="6" fill="#ff8977"/><path d="m8 14 6 6 9-12" fill="none" stroke="#071d68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="46" width="28" height="28" rx="6" fill="#55d9c5"/><path d="m54 14 6 6 9-12" fill="none" stroke="#071d68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="92" width="28" height="28" rx="6" fill="#ffcf80"/><path d="m100 14 6 6 9-12" fill="none" stroke="#071d68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M148 14h236" stroke="#9db7ff" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+      </g>
+      <g transform="translate(0 122)">
+        <path d="M0 0h386" stroke="#9db7ff" stroke-opacity=".45"/>
+        <text x="0" y="41" fill="#e2eafb" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2">DIAGNOZA · PRIORYTETY · PLAN TYGODNIA</text>
+      </g>
+    </g>
+    <g transform="translate(697 1010) rotate(8)">
+      <rect x="0" y="0" width="133" height="194" rx="9" fill="#f9fbff" stroke="#c8d3e6" stroke-width="2"/>
+      <text x="16" y="30" fill="#102a70" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1">PLAN 7 DNI</text>
+      <path d="M16 46h101M16 78h101M16 110h101M16 142h101M16 174h101" stroke="#bfcce0" stroke-width="2"/>
+      <rect x="16" y="53" width="38" height="17" rx="4" fill="#ff8977"/><rect x="66" y="85" width="44" height="17" rx="4" fill="#55d9c5"/><rect x="25" y="117" width="53" height="17" rx="4" fill="#ffcf80"/>
+    </g>
+    <text x="244" y="1210" fill="#b7c8f4" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="3">KILKA PRZEDMIOTÓW · REALNY TYDZIEŃ</text>
+  </g>
+  <g transform="translate(71 1510)">
+    <circle cx="8" cy="8" r="7" fill="#55d9c5"/>
+    <path d="M39 8h220" stroke="#9db7ff" stroke-opacity=".5"/>
+    <text x="281" y="14" fill="#cfdbfa" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3">NAUKA · PLAN · SPOKÓJ</text>
+  </g>
+</svg>

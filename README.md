@@ -1,41 +1,18 @@
-# Nauka bez chaosu — landing page
+# Nauka bez chaosu — strona sprzedażowa
 
-Responsywna, jednostronicowa strona sprzedażowa dla publikacji PDF „Nauka bez chaosu — przewodnik + zeszyt ćwiczeń”. Projekt nie zawiera pełnego pliku PDF.
+Responsywna strona jednego e-booka, przygotowana w HTML, CSS i JavaScript. Nie wymaga zależności ani procesu kompilacji.
 
-## Uruchomienie lokalne
+## Podgląd i publikacja
 
-Otwórz `index.html` w przeglądarce albo uruchom prosty serwer w katalogu projektu:
+Otwórz `index.html` w przeglądarce. Po umieszczeniu plików w katalogu głównym repozytorium ustaw w Netlify katalog publikacji na `.` i pozostaw komendę budowania pustą. Wdrażaj wyłącznie pliki strony i katalog `assets`.
 
-```bash
-python -m http.server 8000
-```
+## Sprzedaż i dostawa
 
-Następnie przejdź pod `http://localhost:8000`.
+1. Link do koszyka jest zapisany w jednym miejscu: `CHECKOUT_URL` w `script.js`. Wszystkie przyciski zakupu korzystają z tego ustawienia i otwierają koszyk w tej samej karcie.
+2. Cena produktu wynosi 29,99 zł i jest widoczna w ofercie.
+3. Naffy obsługuje płatność i wysyła kupującemu e-mail z linkiem do produktu cyfrowego. Pełny PDF przechowuj na platformie sprzedażowej, nie w publicznym repozytorium.
+4. Regulamin sprzedawcy i polityka prywatności są dostępne przy koszyku Naffy.
 
-## Podłączenie płatności
+Koszyk Naffy przyjmuje płatności i obsługuje dostawę produktu cyfrowego. Nie dodano fikcyjnych opinii.
 
-W pliku `index.html` znajdź sekcję `KONFIGURACJA SPRZEDAŻY` i uzupełnij:
-
-```js
-const PAYMENT_URL = "";
-```
-
-Wklej pełny adres koszyka / checkoutu z Naffy, Easycart lub innej wybranej platformy. Puste pole pozostawia bezpieczny tryb demonstracyjny — przycisk nie symuluje zakupu.
-
-Na platformie sprzedażowej skonfiguruj produkt cyfrowy, cenę, dane sprzedawcy, komunikaty dla kupującego oraz automatyczne udostępnienie oryginalnego PDF po potwierdzeniu płatności.
-
-## Przed publikacją uzupełnij
-
-- cenę produktu w sekcji oferty;
-- link do koszyka w `PAYMENT_URL`;
-- dane sprzedawcy i kontakt;
-- regulamin, politykę prywatności oraz informacje o prawach konsumenta;
-- zasady i sposób dostarczenia pliku na platformie płatniczej.
-
-## Publikacja
-
-Projekt jest statyczny i nie wymaga procesu budowania. Można go opublikować na Netlify lub innym hostingu statycznym. W Netlify katalog publikacji to `.`.
-
-## Bezpieczeństwo pliku
-
-Kompletny e-book PDF nie znajduje się w repozytorium ani katalogu strony. Po zakupie powinien być dostarczany przez skonfigurowaną platformę sprzedażową. Podglądy arkuszy są wizualizacjami HTML, nie kopiami pełnych stron PDF.
+Grafiki przygotowano jako autorskie ilustracje SVG i wybrane fragmenty stron PDF. Topview nie jest dostępny w tym środowisku.
